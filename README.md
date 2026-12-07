@@ -1,6 +1,6 @@
 # ReceiptLens
 
-> **About this fork.** This is a fork of [SlateGitOrg/receiptlens](https://github.com/SlateGitOrg/receiptlens), MIT-licensed, by SlateGit. The code, tests and results below are the upstream project's work; this fork changes only this note, the CI badge and the repository links. See the commit history for authorship.
+> **About this fork.** This is a fork of [SlateGitOrg/receiptlens](https://github.com/SlateGitOrg/receiptlens), MIT-licensed, by SlateGit. The code, tests and results below are the upstream project's work; this fork changes only this note, the CI badge and the repository links, and pins CI to Flutter 3.47.8 (the release the project was built with). See the commit history for authorship.
 
 [![CI](https://github.com/waveweaver/receiptlens/actions/workflows/ci.yml/badge.svg)](https://github.com/waveweaver/receiptlens/actions/workflows/ci.yml)
 
